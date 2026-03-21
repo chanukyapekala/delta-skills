@@ -1,0 +1,10 @@
+{
+  "name": "delta-skills",
+  "plugins": [
+    {
+      "name": "delta-skills",
+      "path": ".",
+      "description": "Inspect and debug Delta Lake tables — no Spark, no libraries, no setup."
+    }
+  ]
+}
