@@ -93,7 +93,7 @@ Operation:   MERGE
 Timestamp:   2025-03-18 09:12:33 UTC
 Engine:      Apache-Spark/3.5.0 Delta-Lake/3.3.0
 Isolation:   Serializable
-User:        REMOVED
+User:        svc-pipeline@gmail.com
 
 Metrics:
   numSourceRows:              24,000
