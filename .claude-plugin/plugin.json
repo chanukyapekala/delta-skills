@@ -7,10 +7,10 @@
   },
   "repository": "https://github.com/chanukyapekala/delta-skills",
   "skills": [
-    "skills/inspect-table",
-    "skills/show-history",
-    "skills/show-log",
-    "skills/time-travel",
-    "skills/validate"
+    "./skills/inspect-table",
+    "./skills/show-history",
+    "./skills/show-log",
+    "./skills/time-travel",
+    "./skills/validate"
   ]
 }
