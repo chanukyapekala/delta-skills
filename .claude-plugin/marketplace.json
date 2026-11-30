@@ -1,5 +1,6 @@
 {
   "name": "delta-skills",
+  "description": "Claude Code skills for inspecting and debugging Delta Lake tables.",
   "owner": {
     "name": "chanukyapekala"
   },
