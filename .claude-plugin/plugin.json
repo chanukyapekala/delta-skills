@@ -6,11 +6,13 @@
     "name": "chanukyapekala"
   },
   "repository": "https://github.com/chanukyapekala/delta-skills",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "skills": [
-    "skills/inspect-table",
-    "skills/show-history",
-    "skills/show-log",
-    "skills/time-travel",
-    "skills/validate"
+    "./skills/inspect-table",
+    "./skills/show-history",
+    "./skills/show-log",
+    "./skills/time-travel",
+    "./skills/validate"
   ]
 }
