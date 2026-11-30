@@ -114,7 +114,7 @@ Tested on macOS and Linux. Windows support is not yet verified.
 
 ## Contributing
 
-This is v0.0.1 — early and intentionally minimal. Contributions, ideas, and new skills are welcome.
+This is v0.0.2 — early and intentionally minimal. Contributions, ideas, and new skills are welcome.
 
 Open an issue or submit a PR at: https://github.com/chanukyapekala/delta-skills
 
