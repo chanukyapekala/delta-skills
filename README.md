@@ -112,6 +112,10 @@ No Spark cluster. No SDK. No setup.
 
 Tested on macOS and Linux. Windows support is not yet verified.
 
+## Privacy
+
+Local reads only. No telemetry, no network calls and no writes. See [PRIVACY.md](PRIVACY.md).
+
 ## Contributing
 
 This is v0.0.2 — early and intentionally minimal. Contributions, ideas, and new skills are welcome.
